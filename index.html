@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bean There — Coffee Shop</title>
+<style>
+:root{--brown:#4b2e1e;--cream:#f7efe3;--accent:#c07a3a}
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,serif;background:var(--cream);color:var(--brown);line-height:1.5}
+header{background:var(--brown);color:var(--cream);text-align:center;padding:4rem 1rem}
+header h1{font-size:3rem;margin:0}header p{margin:.5rem 0 0;color:#e2c9a8;font-style:italic}
+section{max-width:800px;margin:0 auto;padding:2.5rem 1.25rem}
+h2{border-bottom:2px solid var(--accent);padding-bottom:.3rem}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.5rem}
+.item{display:flex;justify-content:space-between;gap:1rem;padding:.4rem 0;border-bottom:1px dotted #b79a7b}
+.item small{display:block;color:#7a5c44}
+iframe{width:100%;height:380px;border:0;border-radius:8px}
+footer{text-align:center;padding:2rem;background:var(--brown);color:var(--cream)}
+</style></head><body>
+<header><h1>☕ Bean There</h1><p>Freshly roasted. Warmly served.</p></header>
+<section id="menu"><h2>Menu</h2><div class="menu">
+<div><h3>Coffee</h3>
+<div class="item"><span>Espresso<small>Double shot</small></span><b>$3.00</b></div>
+<div class="item"><span>Americano<small>Espresso, hot water</small></span><b>$3.50</b></div>
+<div class="item"><span>Cappuccino<small>Foamy and classic</small></span><b>$4.25</b></div>
+<div class="item"><span>Latte<small>Silky steamed milk</small></span><b>$4.50</b></div>
+<div class="item"><span>Cold Brew<small>Steeped 18 hours</small></span><b>$4.75</b></div></div>
+<div><h3>Bites</h3>
+<div class="item"><span>Butter Croissant</span><b>$3.25</b></div>
+<div class="item"><span>Blueberry Muffin</span><b>$3.50</b></div>
+<div class="item"><span>Avocado Toast</span><b>$7.50</b></div>
+<div class="item"><span>Chocolate Cookie</span><b>$2.75</b></div></div>
+</div></section>
+<section id="visit"><h2>Find Us</h2>
+<p>123 Main Street · Open daily 7am – 6pm</p>
+<iframe title="Map" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-0.13%2C51.50%2C-0.11%2C51.51&layer=mapnik&marker=51.505%2C-0.12"></iframe>
+</section>
+<footer>© Bean There</footer>
+</body></html>
